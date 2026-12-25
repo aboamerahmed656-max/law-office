@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أحمد أبو عامر — خدمات قانونية وحجز استشارة</title>
+<meta name="description" content="أحمد أبو عامر، خريج كلية الحقوق جامعة كفر الشيخ ٢٠٢٥، وسنتان مساعداً قانونياً. صياغة عقود ومذكرات، بحث قانوني، وتنظيم ملفات القضايا، مع حجز موعد استشارة.">
+<meta property="og:title" content="أحمد أبو عامر — خدمات قانونية وحجز استشارة">
+<meta property="og:description" content="صياغة عقود ومذكرات، بحث قانوني، وتنظيم ملفات القضايا. احجز موعد استشارة من الموقع.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#10263c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%2310263c'/><text x='32' y='44' font-size='30' font-family='serif' fill='%23c8a35a' text-anchor='middle'>أ</text></svg>">
+<style>
+  :root{
+    --ink:#10263c;
+    --ink-soft:#31465c;
+    --gold:#b08d47;
+    --gold-soft:#e7d9bd;
+    --paper:#f8f6f1;
+    --card:#ffffff;
+    --line:#e3ded2;
+    --muted:#6b7885;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(16,38,60,.05), 0 12px 32px -18px rgba(16,38,60,.35);
+    --wrap:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"IBM Plex Sans Arabic","Segoe UI",system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:Amiri,"Times New Roman",serif;line-height:1.25;margin:0;font-weight:700}
+  p{margin:0}
+  a{color:inherit}
+  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+  .eyebrow{
+    font-size:13px;letter-spacing:.06em;color:var(--gold);font-weight:600;
+    display:flex;align-items:center;gap:10px;margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);display:block}
+  section{padding:56px 0}
+  .section-head{max-width:640px;margin-bottom:30px}
+  .section-head h2{font-size:clamp(26px,5.4vw,36px);margin-bottom:12px}
+  .section-head p{color:var(--ink-soft)}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:40;background:rgba(248,246,241,.92);
+    backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line);
+  }
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .monogram{
+    width:38px;height:38px;border-radius:11px;background:var(--ink);color:var(--gold);
+    display:grid;place-items:center;font-family:Amiri,serif;font-size:20px;flex:none;
+  }
+  .brand-name{font-weight:600;font-size:15px;line-height:1.3}
+  .brand-sub{display:block;font-size:11.5px;color:var(--muted);font-weight:400}
+  .lang-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+    padding:8px 14px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap;
+  }
+  .lang-btn:hover{border-color:var(--gold);color:var(--gold)}
+
+  /* hero */
+  .hero{
+    background:linear-gradient(165deg,#10263c 0%,#17324b 58%,#1d3d59 100%);
+    color:#f4f1ea;padding:64px 0 56px;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset-inline-start:-120px;bottom:-160px;width:360px;height:360px;
+    border-radius:50%;border:1px solid rgba(200,163,90,.28);
+  }
+  .hero .eyebrow{color:var(--gold-soft)}
+  .hero .eyebrow::before{background:var(--gold-soft)}
+  .hero h1{font-size:clamp(34px,8.4vw,58px);letter-spacing:-.01em}
+  .hero .role{
+    font-size:clamp(17px,4.4vw,21px);color:#dfd7c6;margin-top:10px;font-weight:500;
+  }
+  .hero p.lede{color:#cfd8e0;margin-top:18px;max-width:56ch;font-size:16.5px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    background:var(--gold);color:#1b1403;text-decoration:none;border:1px solid var(--gold);
+    padding:14px 26px;border-radius:999px;font-weight:700;font-size:16px;cursor:pointer;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px -14px rgba(0,0,0,.6)}
+  .btn.ghost{background:transparent;color:#f4f1ea;border-color:rgba(244,241,234,.42)}
+  .btn.ghost:hover{background:rgba(244,241,234,.08)}
+  .facts{
+    list-style:none;display:grid;grid-template-columns:1fr;gap:10px;
+    margin:34px 0 0;padding:0;border-top:1px solid rgba(244,241,234,.16);padding-top:22px;
+  }
+  .facts li{display:flex;gap:10px;align-items:flex-start;color:#dfd7c6;font-size:15px}
+  .facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);margin-top:11px;flex:none}
+
+  /* about */
+  .about-grid{display:grid;gap:22px}
+  .about-copy p + p{margin-top:14px}
+  .about-copy{color:var(--ink-soft)}
+  .status-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 22px;box-shadow:var(--shadow);border-inline-start:4px solid var(--gold);
+  }
+  .status-card h3{font-size:19px;margin-bottom:8px;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700}
+  .status-card p{font-size:15px;color:var(--ink-soft)}
+  .kv{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px;font-size:14.5px}
+  .kv li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+  .kv span:first-child{color:var(--muted)}
+  .kv span:last-child{font-weight:600;text-align:end}
+
+  /* services */
+  .cards{display:grid;grid-template-columns:1fr;gap:14px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;box-shadow:var(--shadow);transition:transform .16s ease, border-color .16s ease;
+  }
+  .card:hover{transform:translateY(-2px);border-color:var(--gold-soft)}
+  .card h3{font-size:20px;margin-bottom:8px;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700}
+  .card p{font-size:15px;color:var(--ink-soft)}
+  .card .tags{margin-top:12px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+
+  /* steps */
+  .steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+  .steps li{
+    counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 22px;display:flex;gap:16px;align-items:flex-start;box-shadow:var(--shadow);
+  }
+  .steps li::before{
+    content:counter(s);font-family:Amiri,serif;font-size:20px;color:var(--gold);
+    background:#faf7f0;border:1px solid var(--gold-soft);border-radius:50%;
+    width:38px;height:38px;display:grid;place-items:center;flex:none;
+  }
+  .steps h3{font-size:17.5px;margin-bottom:4px;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:700}
+  .steps p{font-size:15px;color:var(--ink-soft)}
+
+  /* booking */
+  .book{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .book-grid{display:grid;gap:26px}
+  .book-note{font-size:14.5px;color:var(--muted);margin-top:16px}
+  .book-note strong{color:var(--ink)}
+  form{display:grid;gap:16px;margin-top:4px}
+  .field{display:grid;gap:7px}
+  label{font-size:14px;font-weight:600;color:var(--ink)}
+  label .opt{font-weight:400;color:var(--muted);font-size:12.5px}
+  input,select,textarea{
+    font:inherit;font-size:16px;color:var(--ink);background:#fdfcfa;
+    border:1px solid var(--line);border-radius:12px;padding:13px 14px;width:100%;
+    transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  input:focus,select:focus,textarea:focus{
+    outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,141,71,.15);background:#fff;
+  }
+  textarea{min-height:120px;resize:vertical}
+  .two{display:grid;gap:16px}
+  .submit{width:100%;margin-top:4px}
+  .submit[disabled]{opacity:.65;cursor:progress}
+  .form-msg{border-radius:12px;padding:14px 16px;font-size:15px;display:none}
+  .form-msg.ok{display:block;background:#eef7ef;border:1px solid #c6e2c8;color:#1f5130}
+  .form-msg.err{display:block;background:#fdf0ee;border:1px solid #f0cdc7;color:#7c2d1e}
+  .form-msg a{font-weight:600}
+  .privacy{font-size:12.5px;color:var(--muted);margin-top:2px}
+
+  /* footer */
+  footer{padding:40px 0 110px;color:var(--muted);font-size:14px}
+  .foot-in{display:grid;gap:14px}
+  .foot-brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:600}
+  .foot-links{display:flex;flex-wrap:wrap;gap:16px}
+  .foot-links a{text-decoration:none;color:var(--ink-soft)}
+  .foot-links a:hover{color:var(--gold)}
+
+  /* mobile sticky cta */
+  .mobile-cta{
+    position:fixed;inset-inline:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(248,246,241,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px);
+  }
+  .mobile-cta a{width:100%}
+
+  /* rtl/ltr niceties */
+  html[dir="ltr"] .eyebrow::before{margin-inline-end:0}
+  html[dir="ltr"] .status-card{border-inline-start:4px solid var(--gold)}
+
+  @media (min-width:640px){
+    .facts{grid-template-columns:repeat(3,1fr);gap:18px}
+    .facts li + li{border-inline-start:1px solid rgba(244,241,234,.16);padding-inline-start:18px}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .steps li{flex-direction:column;gap:12px}
+    .two{grid-template-columns:1fr 1fr}
+    .foot-in{grid-template-columns:1fr auto;align-items:center}
+  }
+  @media (min-width:900px){
+    section{padding:76px 0}
+    .about-grid{grid-template-columns:1.35fr 1fr;gap:34px;align-items:start}
+    .cards{grid-template-columns:repeat(3,1fr)}
+    .book-grid{grid-template-columns:.9fr 1.1fr;gap:48px}
+    .hero{padding:88px 0 76px}
+    .mobile-cta{display:none}
+    footer{padding-bottom:56px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top">
+      <span class="monogram">أ</span>
+      <span class="brand-name">
+        <span data-ar="أحمد أبو عامر" data-en="Ahmed H. Abo Amer">أحمد أبو عامر</span>
+        <span class="brand-sub" data-ar="خدمات قانونية" data-en="Legal services">خدمات قانونية</span>
+      </span>
+    </a>
+    <button class="lang-btn" id="langBtn" type="button" aria-label="تغيير اللغة">English</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow" data-ar="استشارات وخدمات قانونية · الإسكندرية وكفر الشيخ · عن بُعد" data-en="Legal services &amp; consultations · Alexandria &amp; Kafr El-Sheikh · Remote">استشارات وخدمات قانونية · الإسكندرية وكفر الشيخ · عن بُعد</p>
+      <h1 data-ar="أحمد أبو عامر" data-en="Ahmed H. Abo Amer">أحمد أبو عامر</h1>
+      <p class="role" data-ar="ليسانس الحقوق ٢٠٢٥ · سنتان مساعداً قانونياً في مكتب محاماة" data-en="LLB 2025 · Two years as a legal assistant in a law office">ليسانس الحقوق ٢٠٢٥ · سنتان مساعداً قانونياً في مكتب محاماة</p>
+      <p class="lede" data-ar="شغل قانوني مكتوب بعناية: عقود، مذكرات، بحث، وملفات قضايا مرتبة — وموعد استشارة تحجزه من هنا في أقل من دقيقة." data-en="Careful legal work in writing: contracts, memos, research and organised case files — and a consultation you can book here in under a minute.">شغل قانوني مكتوب بعناية: عقود، مذكرات، بحث، وملفات قضايا مرتبة — وموعد استشارة تحجزه من هنا في أقل من دقيقة.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#book" data-ar="احجز استشارة" data-en="Book a consultation">احجز استشارة</a>
+        <a class="btn ghost" href="#services" data-ar="شوف الخدمات" data-en="See the services">شوف الخدمات</a>
+      </div>
+      <ul class="facts">
+        <li data-ar="ليسانس الحقوق — جامعة كفر الشيخ ٢٠٢٥" data-en="LLB — Kafr El-Sheikh University, 2025">ليسانس الحقوق — جامعة كفر الشيخ ٢٠٢٥</li>
+        <li data-ar="سنتان على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ" data-en="Two years on civil, criminal, personal-status and enforcement cases">سنتان على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ</li>
+        <li data-ar="مطوبس · الإسكندرية · مواعيد عن بُعد" data-en="Metoubas · Alexandria · remote appointments">مطوبس · الإسكندرية · مواعيد عن بُعد</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="section-head">
+          <p class="eyebrow" data-ar="من أنا" data-en="About">من أنا</p>
+          <h2 data-ar="اشتغلت على الورق اللي بيوقف قضية أو يخلّصها" data-en="I have worked on the paper that makes or breaks a case">اشتغلت على الورق اللي بيوقف قضية أو يخلّصها</h2>
+        </div>
+        <p data-ar="من كوم دميس، مركز مطوبس، محافظة كفر الشيخ. خريج كلية الحقوق جامعة كفر الشيخ دفعة ٢٠٢٥، واشتغلت سنتين مساعداً قانونياً في مكتب محاماة من ٢٠٢٤ لـ ٢٠٢٦، على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ، مع صياغة العقود والمذكرات." data-en="From Kom Demis, Metoubas, Kafr El-Sheikh. LLB from Kafr El-Sheikh University, class of 2025, and two years as a legal assistant in a law office from 2024 to 2026 — civil, criminal, personal-status and enforcement cases, plus contract and memo drafting.">من كوم دميس، مركز مطوبس، محافظة كفر الشيخ. خريج كلية الحقوق جامعة كفر الشيخ دفعة ٢٠٢٥، واشتغلت سنتين مساعداً قانونياً في مكتب محاماة من ٢٠٢٤ لـ ٢٠٢٦، على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ، مع صياغة العقود والمذكرات.</p>
+        <p data-ar="اتعلمت في المكتب إن الورقة المكتوبة كويس تمنع خلاف بعد شهور، وإن ترتيب الملف بيوفّر جلسة كاملة. الشغل اللي بقدّمه هنا هو نفس الشغل: مكتوب، ومرتّب، ومتراجع قبل التسليم." data-en="In the office I learned that a well-drafted document prevents a dispute months later, and that an organised file saves a whole hearing. The work I offer here is the same: written, organised, and reviewed before it is handed over.">اتعلمت في المكتب إن الورقة المكتوبة كويس تمنع خلاف بعد شهور، وإن ترتيب الملف بيوفّر جلسة كاملة. الشغل اللي بقدّمه هنا هو نفس الشغل: مكتوب، ومرتّب، ومتراجع قبل التسليم.</p>
+      </div>
+      <aside class="status-card">
+        <h3 data-ar="وضعي القانوني بوضوح" data-en="My status, stated plainly">وضعي القانوني بوضوح</h3>
+        <p data-ar="اجتزت مقابلة نقابة المحامين، واليمين لسه متأجل، فالقيد بالنقابة تحت الإجراء. يعني مش محامٍ مقيد بعد — وبتعامل معاك مساعداً قانونياً، وبأقولك ده قبل أي موعد مش بعده." data-en="I passed the Bar Association interview; the oath is still pending, so registration is in progress. That means I am not yet a registered lawyer — I work with you as a legal assistant, and I say so before any appointment, not after.">اجتزت مقابلة نقابة المحامين، واليمين لسه متأجل، فالقيد بالنقابة تحت الإجراء. يعني مش محامٍ مقيد بعد — وبتعامل معاك مساعداً قانونياً، وبأقولك ده قبل أي موعد مش بعده.</p>
+        <ul class="kv">
+          <li><span data-ar="الموقع" data-en="Based in">الموقع</span><span data-ar="مطوبس، كفر الشيخ" data-en="Metoubas, Kafr El-Sheikh">مطوبس، كفر الشيخ</span></li>
+          <li><span data-ar="المواعيد" data-en="Appointments">المواعيد</span><span data-ar="الإسكندرية وعن بُعد" data-en="Alexandria &amp; remote">الإسكندرية وعن بُعد</span></li>
+          <li><span data-ar="اللغات" data-en="Languages">اللغات</span><span data-ar="العربية (أصلية) · الإنجليزية (عملية)" data-en="Arabic (native) · English (working)">العربية (أصلية) · الإنجليزية (عملية)</span></li>
+          <li><span data-ar="التوفر" data-en="Availability">التوفر</span><span data-ar="من الآن" data-en="From now">من الآن</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services" style="background:#f2efe8;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-ar="الخدمات" data-en="Services">الخدمات</p>
+        <h2 data-ar="إيه اللي أقدر أعمله لك" data-en="What I can do for you">إيه اللي أقدر أعمله لك</h2>
+        <p data-ar="كل خدمة بتسلّم مكتوبة، بالعربي، ومراجَعة قبل التسليم." data-en="Every service is delivered in writing, in Arabic, and reviewed before handover.">كل خدمة بتسلّم مكتوبة، بالعربي، ومراجَعة قبل التسليم.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3 data-ar="استشارة في مسألة قانونية" data-en="Consultation on a legal matter">استشارة في مسألة قانونية</h3>
+          <p data-ar="تجلس معايا وتشرح الموضوع، وأطلع لك رأياً مكتوباً: موقفك القانوني، والخطوات الجاية، والمستندات اللي تحتاجها." data-en="You explain the matter, and I give you a written view: where you stand, the next steps, and the documents you need.">تجلس معايا وتشرح الموضوع، وأطلع لك رأياً مكتوباً: موقفك القانوني، والخطوات الجاية، والمستندات اللي تحتاجها.</p>
+          <p class="tags" data-ar="مدني · جنائي · أحوال شخصية · تنفيذ" data-en="Civil · Criminal · Personal status · Enforcement">مدني · جنائي · أحوال شخصية · تنفيذ</p>
+        </article>
+        <article class="card">
+          <h3 data-ar="صياغة العقود" data-en="Contract drafting">صياغة العقود</h3>
+          <p data-ar="عقد بلغة واضحة يحدد حقوق والتزامات كل طرف، ويقلل الخلاف بعد التنفيذ." data-en="A contract in plain language that fixes each party's rights and obligations and reduces disputes later.">عقد بلغة واضحة يحدد حقوق والتزامات كل طرف، ويقلل الخلاف بعد التنفيذ.</p>
+          <p class="tags" data-ar="إيجار · بيع · توكيل · اتفاق عمل" data-en="Lease · Sale · Power of attorney · Employment">إيجار · بيع · توكيل · اتفاق عمل</p>
+        </article>
+        <article class="card">
+          <h3 data-ar="مراجعة عقد جاهز" data-en="Reviewing an existing contract">مراجعة عقد جاهز</h3>
+          <p data-ar="قراءة العقد وتحديد البنود الضعيفة أو الغامضة، مع صياغة بديل لكل بند قبل ما تمضي." data-en="I read the contract, flag weak or ambiguous clauses, and draft an alternative for each one before you sign.">قراءة العقد وتحديد البنود الضعيفة أو الغامضة، مع صياغة بديل لكل بند قبل ما تمضي.</p>
+          <p class="tags" data-ar="تقرير ملاحظات · تعديلات مقترحة" data-en="Notes report · Proposed redlines">تقرير ملاحظات · تعديلات مقترحة</p>
+        </article>
+        <article class="card">
+          <h3 data-ar="المذكرات والإنذارات" data-en="Memos and formal notices">المذكرات والإنذارات</h3>
+          <p data-ar="مذكرة مرتبة: وقائع، ثم أسانيد قانونية، ثم طلبات محددة في الآخر — أو إنذار رسمي بالشكل الصح." data-en="A structured memo: facts, then legal grounds, then clear requests — or a formal notice drafted properly.">مذكرة مرتبة: وقائع، ثم أسانيد قانونية، ثم طلبات محددة في الآخر — أو إنذار رسمي بالشكل الصح.</p>
+          <p class="tags" data-ar="مذكرات دفاع · مطالبات · إنذارات" data-en="Defence memos · Claims · Notices">مذكرات دفاع · مطالبات · إنذارات</p>
+        </article>
+        <article class="card">
+          <h3 data-ar="البحث القانوني" data-en="Legal research">البحث القانوني</h3>
+          <p data-ar="مذكرة بحث في نقطة محددة، كل رأي فيها جنبه النص أو الحكم اللي بيستند عليه." data-en="A research memo on one point, with the text or judgment behind every position cited next to it.">مذكرة بحث في نقطة محددة، كل رأي فيها جنبه النص أو الحكم اللي بيستند عليه.</p>
+          <p class="tags" data-ar="نصوص · أحكام · قائمة مصادر" data-en="Statutes · Judgments · Source list">نصوص · أحكام · قائمة مصادر</p>
+        </article>
+        <article class="card">
+          <h3 data-ar="تنظيم ملف القضية" data-en="Organising a case file">تنظيم ملف القضية</h3>
+          <p data-ar="ملف يترتب بحيث تلاقي أي مستند في ثانية، وتعرف المطلوب في الجلسة الجاية." data-en="A file arranged so any document is found in seconds and you know what the next hearing needs.">ملف يترتب بحيث تلاقي أي مستند في ثانية، وتعرف المطلوب في الجلسة الجاية.</p>
+          <p class="tags" data-ar="فهرس مستندات · حافظة جلسة · نسخة رقمية" data-en="Document index · Hearing folder · Digital copy">فهرس مستندات · حافظة جلسة · نسخة رقمية</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-ar="طريقة الحجز" data-en="How booking works">طريقة الحجز</p>
+        <h2 data-ar="٣ خطوات من غير لف" data-en="Three steps, nothing complicated">٣ خطوات من غير لف</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <div>
+            <h3 data-ar="ابعت الطلب" data-en="Send the request">ابعت الطلب</h3>
+            <p data-ar="تكتب اسمك ورقمك ونوع الموضوع والوقت اللي يناسبك في الفورم تحت." data-en="Your name, number, the type of matter and a time that suits you, in the form below.">تكتب اسمك ورقمك ونوع الموضوع والوقت اللي يناسبك في الفورم تحت.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3 data-ar="أراجعه وأتواصل" data-en="I review and reply">أراجعه وأتواصل</h3>
+            <p data-ar="أقرأ الطلب وأتواصل معاك لتأكيد الميعاد، وأقولك الأجر قبل الموعد." data-en="I read the request, contact you to confirm the appointment, and tell you the fee before it.">أقرأ الطلب وأتواصل معاك لتأكيد الميعاد، وأقولك الأجر قبل الموعد.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3 data-ar="الاستشارة" data-en="The consultation">الاستشارة</h3>
+            <p data-ar="أونلاين أو بموعد في الإسكندرية، وحضر معاك أي مستندات عندك." data-en="Online, or in person in Alexandria — bring whatever documents you have.">أونلاين أو بموعد في الإسكندرية، وحضر معاك أي مستندات عندك.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="book" class="book">
+    <div class="wrap book-grid">
+      <div>
+        <div class="section-head" style="margin-bottom:18px">
+          <p class="eyebrow" data-ar="حجز موعد" data-en="Booking">حجز موعد</p>
+          <h2 data-ar="احجز استشارة" data-en="Book a consultation">احجز استشارة</h2>
+        </div>
+        <p data-ar="اكتب طلبك هنا وأنا أرد عليك لتأكيد الميعاد. مفيش أي مبلغ بيتدفع على الموقع — الأجر يُتفق عليه قبل الموعد مباشرة." data-en="Write your request here and I will come back to you to confirm the time. Nothing is paid on this site — the fee is agreed just before the appointment.">اكتب طلبك هنا وأنا أرد عليك لتأكيد الميعاد. مفيش أي مبلغ بيتدفع على الموقع — الأجر يُتفق عليه قبل الموعد مباشرة.</p>
+        <p class="book-note" data-ar="<strong>بياناتك بتروح لإيميلي بس</strong>، مش بتظهر لأي حد تاني على الموقع." data-en="<strong>Your details go to my email only</strong> — they are never shown to anyone else on this site."><strong>بياناتك بتروح لإيميلي بس</strong>، مش بتظهر لأي حد تاني على الموقع.</p>
+      </div>
+
+      <div>
+        <form id="bookingForm" novalidate>
+          <input type="hidden" name="_subject" value="طلب استشارة جديد من الموقع">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0" aria-hidden="true">
+
+          <div class="field">
+            <label for="f-name" data-ar="الاسم" data-en="Name">الاسم</label>
+            <input id="f-name" name="name" type="text" required autocomplete="name" data-ar-ph="اسمك بالكامل" data-en-ph="Your full name" placeholder="اسمك بالكامل">
+          </div>
+
+          <div class="two">
+            <div class="field">
+              <label for="f-phone" data-ar="رقم الموبايل" data-en="Mobile number">رقم الموبايل</label>
+              <input id="f-phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel" dir="ltr" data-ar-ph="01xxxxxxxxx" data-en-ph="01xxxxxxxxx" placeholder="01xxxxxxxxx">
+            </div>
+            <div class="field">
+              <label for="f-email"><span data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span> <span class="opt" data-ar="(اختياري)" data-en="(optional)">(اختياري)</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" dir="ltr" data-ar-ph="لو تحب نراسلك" data-en-ph="If you prefer email" placeholder="لو تحب نراسلك">
+            </div>
+          </div>
+
+          <div class="two">
+            <div class="field">
+              <label for="f-matter" data-ar="نوع الموضوع" data-en="Type of matter">نوع الموضوع</label>
+              <select id="f-matter" name="matter" required>
+                <option value="" data-ar="اختر" data-en="Choose">اختر</option>
+                <option value="مدني" data-ar="مدني" data-en="Civil">مدني</option>
+                <option value="جنائي" data-ar="جنائي" data-en="Criminal">جنائي</option>
+                <option value="أحوال شخصية" data-ar="أحوال شخصية" data-en="Personal status">أحوال شخصية</option>
+                <option value="تنفيذ" data-ar="تنفيذ" data-en="Enforcement">تنفيذ</option>
+                <option value="عقود ومراجعة" data-ar="عقود ومراجعة" data-en="Contracts &amp; review">عقود ومراجعة</option>
+                <option value="أخرى" data-ar="أخرى" data-en="Other">أخرى</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-time" data-ar="الوقت المناسب" data-en="Preferred time">الوقت المناسب</label>
+              <select id="f-time" name="preferred_time" required>
+                <option value="" data-ar="اختر" data-en="Choose">اختر</option>
+                <option value="صباحاً ١٠–١٢" data-ar="صباحاً ١٠–١٢" data-en="Morning, 10–12">صباحاً ١٠–١٢</option>
+                <option value="بعد الظهر ١٢–٤" data-ar="بعد الظهر ١٢–٤" data-en="Afternoon, 12–4">بعد الظهر ١٢–٤</option>
+                <option value="مساءً ٤–٨" data-ar="مساءً ٤–٨" data-en="Evening, 4–8">مساءً ٤–٨</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-details" data-ar="تفاصيل مختصرة" data-en="Brief details">تفاصيل مختصرة</label>
+            <textarea id="f-details" name="details" required data-ar-ph="اكتب في سطرين: الموضوع، والمواعيد المهمة، وأي مستندات عندك." data-en-ph="Two lines: the matter, any important dates, and the documents you have." placeholder="اكتب في سطرين: الموضوع، والمواعيد المهمة، وأي مستندات عندك."></textarea>
+          </div>
+
+          <button class="btn submit" type="submit" id="submitBtn" data-ar="ابعت طلب الاستشارة" data-en="Send the consultation request">ابعت طلب الاستشارة</button>
+          <p class="privacy" data-ar="بالضغط على الزر أنت موافق إن بياناتك تتبعت للإيميل الخاص بالمكتب للتواصل بخصوص الطلب." data-en="By sending, you agree that your details are emailed to the office for the purpose of answering this request.">بالضغط على الزر أنت موافق إن بياناتك تتبعت للإيميل الخاص بالمكتب للتواصل بخصوص الطلب.</p>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <div class="foot-brand"><span class="monogram" style="width:32px;height:32px;font-size:17px">أ</span> <span data-ar="أحمد أبو عامر — خدمات قانونية" data-en="Ahmed H. Abo Amer — legal services">أحمد أبو عامر — خدمات قانونية</span></div>
+      <p style="margin-top:8px" data-ar="مطوبس، كفر الشيخ · مواعيد في الإسكندرية · عن بُعد" data-en="Metoubas, Kafr El-Sheikh · appointments in Alexandria · remote">مطوبس، كفر الشيخ · مواعيد في الإسكندرية · عن بُعد</p>
+    </div>
+    <div class="foot-links">
+      <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
+      <a href="#book" data-ar="احجز استشارة" data-en="Book">احجز استشارة</a>
+      <a href="#top" data-ar="أعلى الصفحة" data-en="Top">أعلى الصفحة</a>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:22px;font-size:12.5px;color:var(--muted)">
+    <span data-ar="© ٢٠٢٦ أحمد أبو عامر. الموقع للتعريف بالخدمات وحجز المواعيد، ولا يُعد استشارة قانونية بذاته." data-en="© 2026 Ahmed H. Abo Amer. This site describes services and takes bookings; it is not itself legal advice.">© ٢٠٢٦ أحمد أبو عامر. الموقع للتعريف بالخدمات وحجز المواعيد، ولا يُعد استشارة قانونية بذاته.</span>
+  </div>
+</footer>
+
+<div class="mobile-cta"><a class="btn" href="#book" data-ar="احجز استشارة" data-en="Book a consultation">احجز استشارة</a></div>
+
+<script>
+(function () {
+  var ENDPOINT = "https://formsubmit.co/ajax/aboamerahmed656@gmail.com";
+  var root = document.documentElement;
+  var langBtn = document.getElementById("langBtn");
+  var form = document.getElementById("bookingForm");
+  var msg = document.getElementById("formMsg");
+  var submitBtn = document.getElementById("submitBtn");
+  var lang = "ar";
+
+  var T = {
+    ar: {
+      sending: "بيتبعت…",
+      ok: "وصل الطلب. هتواصل معاك لتأكيد الميعاد. لو مستعجل، ابعت نفس التفاصيل على الإيميل: aboamerahmed656@gmail.com",
+      err: "معلش، الطلب مابعتش. جرّب تاني، أو ابعت التفاصيل على الإيميل: aboamerahmed656@gmail.com",
+      missing: "كمّل الحقول المطلوبة الأول."
+    },
+    en: {
+      sending: "Sending…",
+      ok: "Request received. I will contact you to confirm the time. In a hurry? Email the same details to aboamerahmed656@gmail.com",
+      err: "Sorry, that did not send. Try again, or email the details to aboamerahmed656@gmail.com",
+      missing: "Please complete the required fields first."
+    }
+  };
+
+  function applyLang(l) {
+    lang = l;
+    root.lang = l;
+    root.dir = l === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll("[data-ar]").forEach(function (el) {
+      var v = el.getAttribute("data-" + l);
+      if (v !== null) el.innerHTML = v;
+    });
+    document.querySelectorAll("[data-ar-ph]").forEach(function (el) {
+      var v = el.getAttribute("data-" + l + "-ph");
+      if (v !== null) el.setAttribute("placeholder", v);
+    });
+    langBtn.textContent = l === "ar" ? "English" : "العربية";
+    submitBtn.textContent = submitBtn.getAttribute("data-" + l);
+    document.title = l === "ar"
+      ? "أحمد أبو عامر — خدمات قانونية وحجز استشارة"
+      : "Ahmed H. Abo Amer — legal services & consultation booking";
+    try { history.replaceState(null, "", "#" + l); } catch (e) {}
+  }
+
+  langBtn.addEventListener("click", function () {
+    applyLang(lang === "ar" ? "en" : "ar");
+  });
+
+  function setMsg(kind, text) {
+    msg.className = "form-msg " + kind;
+    msg.textContent = text;
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    msg.className = "form-msg";
+    if (!form.checkValidity()) {
+      setMsg("err", T[lang].missing);
+      var first = form.querySelector(":invalid");
+      if (first) first.focus();
+      return;
+    }
+    var payload = {};
+    new FormData(form).forEach(function (v, k) { payload[k] = v; });
+    payload._replyto = payload.email || "";
+
+    submitBtn.disabled = true;
+    var original = submitBtn.textContent;
+    submitBtn.textContent = T[lang].sending;
+
+    fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json().catch(function () { return {}; });
+    }).then(function () {
+      form.reset();
+      setMsg("ok", T[lang].ok);
+    }).catch(function () {
+      setMsg("err", T[lang].err);
+    }).then(function () {
+      submitBtn.disabled = false;
+      submitBtn.textContent = original;
+    });
+  });
+
+  var initial = (location.hash || "").replace("#", "");
+  applyLang(initial === "en" ? "en" : "ar");
+})();
+</script>
+</body>
+</html>
