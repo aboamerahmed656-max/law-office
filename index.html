@@ -444,14 +444,14 @@
   var T = {
     ar: {
       sending: "بيتبعت…",
-      ok: "وصل الطلب. هتواصل معاك لتأكيد الميعاد. لو مستعجل، ابعت نفس التفاصيل على الإيميل: aboamerahmed656@gmail.com",
-      err: "معلش، الطلب مابعتش. جرّب تاني، أو ابعت التفاصيل على الإيميل: aboamerahmed656@gmail.com",
+      ok: "طلبك اتبعت. هتواصل معاك لتأكيد الميعاد. ولو ماحصلش تواصل خلال يوم، ابعت نفس التفاصيل على <a href=\"mailto:aboamerahmed656@gmail.com\">aboamerahmed656@gmail.com</a>.",
+      err: "معلش، الطلب مابعتش. جرّب تاني، أو ابعت التفاصيل على <a href=\"mailto:aboamerahmed656@gmail.com\">aboamerahmed656@gmail.com</a>.",
       missing: "كمّل الحقول المطلوبة الأول."
     },
     en: {
       sending: "Sending…",
-      ok: "Request received. I will contact you to confirm the time. In a hurry? Email the same details to aboamerahmed656@gmail.com",
-      err: "Sorry, that did not send. Try again, or email the details to aboamerahmed656@gmail.com",
+      ok: "Your request has been sent. I will contact you to confirm the time. If you have not heard within a day, email the same details to <a href=\"mailto:aboamerahmed656@gmail.com\">aboamerahmed656@gmail.com</a>.",
+      err: "Sorry, that did not send. Try again, or email the details to <a href=\"mailto:aboamerahmed656@gmail.com\">aboamerahmed656@gmail.com</a>.",
       missing: "Please complete the required fields first."
     }
   };
@@ -480,9 +480,9 @@
     applyLang(lang === "ar" ? "en" : "ar");
   });
 
-  function setMsg(kind, text) {
+  function setMsg(kind, html) {
     msg.className = "form-msg " + kind;
-    msg.textContent = text;
+    msg.innerHTML = html;
   }
 
   form.addEventListener("submit", function (e) {
