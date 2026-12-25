@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أحمد أبو عامر — خدمات قانونية وحجز استشارة</title>
-<meta name="description" content="أحمد أبو عامر، خريج كلية الحقوق جامعة كفر الشيخ ٢٠٢٥، وسنتان مساعداً قانونياً. صياغة عقود ومذكرات، بحث قانوني، وتنظيم ملفات القضايا، مع حجز موعد استشارة.">
-<meta property="og:title" content="أحمد أبو عامر — خدمات قانونية وحجز استشارة">
-<meta property="og:description" content="صياغة عقود ومذكرات، بحث قانوني، وتنظيم ملفات القضايا. احجز موعد استشارة من الموقع.">
+<title>أحمد حمودة أبو عامر — مكتب محاماة قيد التأسيس</title>
+<meta name="description" content="مكتب محاماة قيد التأسيس — أحمد حمودة أبو عامر، ليسانس حقوق جامعة كفر الشيخ ٢٠٢٥، وسنتان مساعداً قانونياً. توعية قانونية، تجهيز مستندات، وصياغة عقود ومذكرات، مع حجز استشارة مبدئية.">
+<meta property="og:title" content="أحمد حمودة أبو عامر — مكتب محاماة قيد التأسيس">
+<meta property="og:description" content="توعية قانونية مبسطة، تجهيز مستندات، وصياغة عقود ومذكرات في المدني والجنائي والأحوال الشخصية والتنفيذ. احجز استشارة مبدئية من الموقع.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#10263c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -173,6 +173,26 @@
   .form-msg a{font-weight:600}
   .privacy{font-size:12.5px;color:var(--muted);margin-top:2px}
 
+  /* notice band */
+  .notice-band{background:#fbf6ea;border-bottom:1px solid var(--gold-soft);padding:12px 0}
+  .notice-in{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:#5f4c22;line-height:1.6}
+  .notice-tag{flex:none;background:var(--gold);color:#1b1403;border-radius:6px;padding:2px 8px;font-weight:700;font-size:12px;margin-top:2px}
+  .notice-in p{margin:0}
+
+  /* faq */
+  .faq{display:grid;gap:10px;max-width:760px}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+  .faq summary{cursor:pointer;padding:16px 18px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--gold);font-size:20px;line-height:1;flex:none}
+  .faq details[open] summary::after{content:"–"}
+  .faq p{padding:0 18px 16px;color:var(--ink-soft);font-size:15px}
+
+  /* tips */
+  .tips{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .tips li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;gap:12px;font-size:15px;color:var(--ink-soft);box-shadow:var(--shadow)}
+  .tips li::before{content:"✓";color:var(--gold);font-weight:700;flex:none}
+
   /* footer */
   footer{padding:40px 0 110px;color:var(--muted);font-size:14px}
   .foot-in{display:grid;gap:14px}
@@ -202,6 +222,7 @@
     .steps li{flex-direction:column;gap:12px}
     .two{grid-template-columns:1fr 1fr}
     .foot-in{grid-template-columns:1fr auto;align-items:center}
+    .tips{grid-template-columns:1fr 1fr}
   }
   @media (min-width:900px){
     section{padding:76px 0}
@@ -221,28 +242,35 @@
     <a class="brand" href="#top">
       <span class="monogram">أ</span>
       <span class="brand-name">
-        <span data-ar="أحمد أبو عامر" data-en="Ahmed H. Abo Amer">أحمد أبو عامر</span>
-        <span class="brand-sub" data-ar="خدمات قانونية" data-en="Legal services">خدمات قانونية</span>
+        <span data-ar="أحمد حمودة أبو عامر" data-en="Ahmed Hamouda Abu Amer">أحمد حمودة أبو عامر</span>
+        <span class="brand-sub" data-ar="مكتب محاماة قيد التأسيس" data-en="Law office under establishment">مكتب محاماة قيد التأسيس</span>
       </span>
     </a>
     <button class="lang-btn" id="langBtn" type="button" aria-label="تغيير اللغة">English</button>
   </div>
 </header>
 
+<div class="notice-band" role="note">
+  <div class="wrap notice-in">
+    <span class="notice-tag" data-ar="تنبيه" data-en="Notice">تنبيه</span>
+    <p data-ar="المكتب قيد التأسيس: اجتاز صاحبه مقابلة نقابة المحامين ولم يؤدِّ اليمين بعد. المحتوى هنا توعية قانونية عامة، وحجز الاستشارة مبدئي، ولا يُقدَّم أيٌّ منهما كخدمة محاماة مقيدة." data-en="The office is under establishment: its founder has passed the Bar Association interview and has not yet taken the oath. The content is general legal awareness and consultation booking is preliminary; neither is offered as a licensed legal service.">المكتب قيد التأسيس: اجتاز صاحبه مقابلة نقابة المحامين ولم يؤدِّ اليمين بعد. المحتوى هنا توعية قانونية عامة، وحجز الاستشارة مبدئي، ولا يُقدَّم أيٌّ منهما كخدمة محاماة مقيدة.</p>
+  </div>
+</div>
+
 <main id="top">
 
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow" data-ar="استشارات وخدمات قانونية · الإسكندرية وكفر الشيخ · عن بُعد" data-en="Legal services &amp; consultations · Alexandria &amp; Kafr El-Sheikh · Remote">استشارات وخدمات قانونية · الإسكندرية وكفر الشيخ · عن بُعد</p>
-      <h1 data-ar="أحمد أبو عامر" data-en="Ahmed H. Abo Amer">أحمد أبو عامر</h1>
-      <p class="role" data-ar="ليسانس الحقوق ٢٠٢٥ · سنتان مساعداً قانونياً في مكتب محاماة" data-en="LLB 2025 · Two years as a legal assistant in a law office">ليسانس الحقوق ٢٠٢٥ · سنتان مساعداً قانونياً في مكتب محاماة</p>
-      <p class="lede" data-ar="شغل قانوني مكتوب بعناية: عقود، مذكرات، بحث، وملفات قضايا مرتبة — وموعد استشارة تحجزه من هنا في أقل من دقيقة." data-en="Careful legal work in writing: contracts, memos, research and organised case files — and a consultation you can book here in under a minute.">شغل قانوني مكتوب بعناية: عقود، مذكرات، بحث، وملفات قضايا مرتبة — وموعد استشارة تحجزه من هنا في أقل من دقيقة.</p>
+      <p class="eyebrow" data-ar="مكتب محاماة قيد التأسيس · الإسكندرية وكفر الشيخ · عن بُعد" data-en="Law office under establishment · Alexandria &amp; Kafr El-Sheikh · Remote">مكتب محاماة قيد التأسيس · الإسكندرية وكفر الشيخ · عن بُعد</p>
+      <h1 data-ar="أحمد حمودة أبو عامر" data-en="Ahmed Hamouda Abu Amer">أحمد حمودة أبو عامر</h1>
+      <p class="role" data-ar="عدالة واضحة… وحقك محفوظ من أول خطوة" data-en="Clear justice… your rights protected from the first step">عدالة واضحة… وحقك محفوظ من أول خطوة</p>
+      <p class="lede" data-ar="نساعدك تفهم موقفك القانوني بهدوء ووضوح: توعية قانونية مبسطة، تجهيز مستنداتك، وصياغة عقود ومذكرات بدقة، في القضايا المدنية والجنائية والأحوال الشخصية والتنفيذ." data-en="We help you understand your legal position calmly and clearly: plain-language legal awareness, document preparation, and precise drafting of contracts and memoranda across civil, criminal, personal-status and enforcement matters.">نساعدك تفهم موقفك القانوني بهدوء ووضوح: توعية قانونية مبسطة، تجهيز مستنداتك، وصياغة عقود ومذكرات بدقة، في القضايا المدنية والجنائية والأحوال الشخصية والتنفيذ.</p>
       <div class="hero-actions">
-        <a class="btn" href="#book" data-ar="احجز استشارة" data-en="Book a consultation">احجز استشارة</a>
-        <a class="btn ghost" href="#services" data-ar="شوف الخدمات" data-en="See the services">شوف الخدمات</a>
+        <a class="btn" href="#book" data-ar="احجز استشارة مبدئية" data-en="Book a preliminary consultation">احجز استشارة مبدئية</a>
+        <a class="btn ghost" href="#services" data-ar="تصفح الخدمات" data-en="Browse services">تصفح الخدمات</a>
       </div>
       <ul class="facts">
-        <li data-ar="ليسانس الحقوق — جامعة كفر الشيخ ٢٠٢٥" data-en="LLB — Kafr El-Sheikh University, 2025">ليسانس الحقوق — جامعة كفر الشيخ ٢٠٢٥</li>
+        <li data-ar="ليسانس حقوق — جامعة كفر الشيخ ٢٠٢٥ (تقدير جيد)" data-en="LLB — Kafr El-Sheikh University, 2025 (Good)">ليسانس حقوق — جامعة كفر الشيخ ٢٠٢٥ (تقدير جيد)</li>
         <li data-ar="سنتان على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ" data-en="Two years on civil, criminal, personal-status and enforcement cases">سنتان على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ</li>
         <li data-ar="مطوبس · الإسكندرية · مواعيد عن بُعد" data-en="Metoubas · Alexandria · remote appointments">مطوبس · الإسكندرية · مواعيد عن بُعد</li>
       </ul>
@@ -256,12 +284,12 @@
           <p class="eyebrow" data-ar="من أنا" data-en="About">من أنا</p>
           <h2 data-ar="اشتغلت على الورق اللي بيوقف قضية أو يخلّصها" data-en="I have worked on the paper that makes or breaks a case">اشتغلت على الورق اللي بيوقف قضية أو يخلّصها</h2>
         </div>
-        <p data-ar="من كوم دميس، مركز مطوبس، محافظة كفر الشيخ. خريج كلية الحقوق جامعة كفر الشيخ دفعة ٢٠٢٥، واشتغلت سنتين مساعداً قانونياً في مكتب محاماة من ٢٠٢٤ لـ ٢٠٢٦، على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ، مع صياغة العقود والمذكرات." data-en="From Kom Demis, Metoubas, Kafr El-Sheikh. LLB from Kafr El-Sheikh University, class of 2025, and two years as a legal assistant in a law office from 2024 to 2026 — civil, criminal, personal-status and enforcement cases, plus contract and memo drafting.">من كوم دميس، مركز مطوبس، محافظة كفر الشيخ. خريج كلية الحقوق جامعة كفر الشيخ دفعة ٢٠٢٥، واشتغلت سنتين مساعداً قانونياً في مكتب محاماة من ٢٠٢٤ لـ ٢٠٢٦، على قضايا مدنية وجنائية وأحوال شخصية وتنفيذ، مع صياغة العقود والمذكرات.</p>
+        <p data-ar="أحمد حمودة أبو عامر، ليسانس حقوق جامعة كفر الشيخ ٢٠٢٥ (تقدير جيد)، وخبرة سنتين مساعدًا قانونيًا في مكتب محاماة (٢٠٢٤–٢٠٢٦) في ملفات مدنية وجنائية وأحوال شخصية وتنفيذ، ومتابعة الجلسات والمواعيد، وصياغة العقود والإنذارات والمذكرات. اجتاز مقابلة نقابة المحامين، والمكتب قيد التأسيس لحين أداء اليمين واستكمال القيد." data-en="Ahmed Hamouda Abu Amer holds an LLB from Kafr El-Sheikh University (2025, Good) and worked two years as a legal assistant in a law firm (2024–2026) on civil, criminal, personal-status and enforcement files, tracking hearings and deadlines and drafting contracts, legal notices and memoranda. He has passed the Bar Association interview; the office is under establishment pending the oath and registration.">أحمد حمودة أبو عامر، ليسانس حقوق جامعة كفر الشيخ ٢٠٢٥ (تقدير جيد)، وخبرة سنتين مساعدًا قانونيًا في مكتب محاماة (٢٠٢٤–٢٠٢٦) في ملفات مدنية وجنائية وأحوال شخصية وتنفيذ، ومتابعة الجلسات والمواعيد، وصياغة العقود والإنذارات والمذكرات. اجتاز مقابلة نقابة المحامين، والمكتب قيد التأسيس لحين أداء اليمين واستكمال القيد.</p>
         <p data-ar="اتعلمت في المكتب إن الورقة المكتوبة كويس تمنع خلاف بعد شهور، وإن ترتيب الملف بيوفّر جلسة كاملة. الشغل اللي بقدّمه هنا هو نفس الشغل: مكتوب، ومرتّب، ومتراجع قبل التسليم." data-en="In the office I learned that a well-drafted document prevents a dispute months later, and that an organised file saves a whole hearing. The work I offer here is the same: written, organised, and reviewed before it is handed over.">اتعلمت في المكتب إن الورقة المكتوبة كويس تمنع خلاف بعد شهور، وإن ترتيب الملف بيوفّر جلسة كاملة. الشغل اللي بقدّمه هنا هو نفس الشغل: مكتوب، ومرتّب، ومتراجع قبل التسليم.</p>
       </div>
       <aside class="status-card">
-        <h3 data-ar="وضعي القانوني بوضوح" data-en="My status, stated plainly">وضعي القانوني بوضوح</h3>
-        <p data-ar="اجتزت مقابلة نقابة المحامين، واليمين لسه متأجل، فالقيد بالنقابة تحت الإجراء. يعني مش محامٍ مقيد بعد — وبتعامل معاك مساعداً قانونياً، وبأقولك ده قبل أي موعد مش بعده." data-en="I passed the Bar Association interview; the oath is still pending, so registration is in progress. That means I am not yet a registered lawyer — I work with you as a legal assistant, and I say so before any appointment, not after.">اجتزت مقابلة نقابة المحامين، واليمين لسه متأجل، فالقيد بالنقابة تحت الإجراء. يعني مش محامٍ مقيد بعد — وبتعامل معاك مساعداً قانونياً، وبأقولك ده قبل أي موعد مش بعده.</p>
+        <h3 data-ar="المكتب قيد التأسيس" data-en="The office is under establishment">المكتب قيد التأسيس</h3>
+        <p data-ar="اجتاز صاحب المكتب مقابلة نقابة المحامين ولم يؤدِّ اليمين بعد، والقيد لم يكتمل. المحتوى هنا توعية قانونية عامة، وحجز الاستشارة مبدئي، ولا يُقدَّم أيٌّ منهما كخدمة محاماة مقيدة — وبتعامل معاك مساعداً قانونياً، وبأقولك ده قبل أي موعد مش بعده." data-en="Its founder has passed the Bar Association interview but has not yet taken the oath, and registration is not complete. The content here is general legal awareness and booking is preliminary; neither is offered as a licensed legal service — I work with you as a legal assistant, and I say so before any appointment, not after.">اجتاز صاحب المكتب مقابلة نقابة المحامين ولم يؤدِّ اليمين بعد، والقيد لم يكتمل. المحتوى هنا توعية قانونية عامة، وحجز الاستشارة مبدئي، ولا يُقدَّم أيٌّ منهما كخدمة محاماة مقيدة — وبتعامل معاك مساعداً قانونياً، وبأقولك ده قبل أي موعد مش بعده.</p>
         <ul class="kv">
           <li><span data-ar="الموقع" data-en="Based in">الموقع</span><span data-ar="مطوبس، كفر الشيخ" data-en="Metoubas, Kafr El-Sheikh">مطوبس، كفر الشيخ</span></li>
           <li><span data-ar="المواعيد" data-en="Appointments">المواعيد</span><span data-ar="الإسكندرية وعن بُعد" data-en="Alexandria &amp; remote">الإسكندرية وعن بُعد</span></li>
@@ -277,38 +305,32 @@
       <div class="section-head">
         <p class="eyebrow" data-ar="الخدمات" data-en="Services">الخدمات</p>
         <h2 data-ar="إيه اللي أقدر أعمله لك" data-en="What I can do for you">إيه اللي أقدر أعمله لك</h2>
-        <p data-ar="كل خدمة بتسلّم مكتوبة، بالعربي، ومراجَعة قبل التسليم." data-en="Every service is delivered in writing, in Arabic, and reviewed before handover.">كل خدمة بتسلّم مكتوبة، بالعربي، ومراجَعة قبل التسليم.</p>
+        <p data-ar="خدمات في المدني والجنائي والأحوال الشخصية والتنفيذ، وصياغة ومراجعة، وتوعية قانونية." data-en="Work across civil, criminal, personal-status and enforcement matters, drafting and review, and legal awareness.">خدمات في المدني والجنائي والأحوال الشخصية والتنفيذ، وصياغة ومراجعة، وتوعية قانونية.</p>
       </div>
       <div class="cards">
         <article class="card">
-          <h3 data-ar="استشارة في مسألة قانونية" data-en="Consultation on a legal matter">استشارة في مسألة قانونية</h3>
-          <p data-ar="تجلس معايا وتشرح الموضوع، وأطلع لك رأياً مكتوباً: موقفك القانوني، والخطوات الجاية، والمستندات اللي تحتاجها." data-en="You explain the matter, and I give you a written view: where you stand, the next steps, and the documents you need.">تجلس معايا وتشرح الموضوع، وأطلع لك رأياً مكتوباً: موقفك القانوني، والخطوات الجاية، والمستندات اللي تحتاجها.</p>
-          <p class="tags" data-ar="مدني · جنائي · أحوال شخصية · تنفيذ" data-en="Civil · Criminal · Personal status · Enforcement">مدني · جنائي · أحوال شخصية · تنفيذ</p>
+          <h3 data-ar="القضايا المدنية" data-en="Civil cases">القضايا المدنية</h3>
+          <p data-ar="عقود، تعويضات، إيجارات، ملكية وحيازة." data-en="Contracts, compensation, leases, ownership and possession.">عقود، تعويضات، إيجارات، ملكية وحيازة.</p>
         </article>
         <article class="card">
-          <h3 data-ar="صياغة العقود" data-en="Contract drafting">صياغة العقود</h3>
-          <p data-ar="عقد بلغة واضحة يحدد حقوق والتزامات كل طرف، ويقلل الخلاف بعد التنفيذ." data-en="A contract in plain language that fixes each party's rights and obligations and reduces disputes later.">عقد بلغة واضحة يحدد حقوق والتزامات كل طرف، ويقلل الخلاف بعد التنفيذ.</p>
-          <p class="tags" data-ar="إيجار · بيع · توكيل · اتفاق عمل" data-en="Lease · Sale · Power of attorney · Employment">إيجار · بيع · توكيل · اتفاق عمل</p>
+          <h3 data-ar="القضايا الجنائية" data-en="Criminal cases">القضايا الجنائية</h3>
+          <p data-ar="توعية بالإجراءات وتجهيز الدفاع والمستندات." data-en="Awareness of procedure, and preparing the defence and the documents.">توعية بالإجراءات وتجهيز الدفاع والمستندات.</p>
         </article>
         <article class="card">
-          <h3 data-ar="مراجعة عقد جاهز" data-en="Reviewing an existing contract">مراجعة عقد جاهز</h3>
-          <p data-ar="قراءة العقد وتحديد البنود الضعيفة أو الغامضة، مع صياغة بديل لكل بند قبل ما تمضي." data-en="I read the contract, flag weak or ambiguous clauses, and draft an alternative for each one before you sign.">قراءة العقد وتحديد البنود الضعيفة أو الغامضة، مع صياغة بديل لكل بند قبل ما تمضي.</p>
-          <p class="tags" data-ar="تقرير ملاحظات · تعديلات مقترحة" data-en="Notes report · Proposed redlines">تقرير ملاحظات · تعديلات مقترحة</p>
+          <h3 data-ar="الأحوال الشخصية" data-en="Personal status">الأحوال الشخصية</h3>
+          <p data-ar="زواج وطلاق، نفقة، حضانة ورؤية، مواريث." data-en="Marriage and divorce, alimony, custody and visitation, inheritance.">زواج وطلاق، نفقة، حضانة ورؤية، مواريث.</p>
         </article>
         <article class="card">
-          <h3 data-ar="المذكرات والإنذارات" data-en="Memos and formal notices">المذكرات والإنذارات</h3>
-          <p data-ar="مذكرة مرتبة: وقائع، ثم أسانيد قانونية، ثم طلبات محددة في الآخر — أو إنذار رسمي بالشكل الصح." data-en="A structured memo: facts, then legal grounds, then clear requests — or a formal notice drafted properly.">مذكرة مرتبة: وقائع، ثم أسانيد قانونية، ثم طلبات محددة في الآخر — أو إنذار رسمي بالشكل الصح.</p>
-          <p class="tags" data-ar="مذكرات دفاع · مطالبات · إنذارات" data-en="Defence memos · Claims · Notices">مذكرات دفاع · مطالبات · إنذارات</p>
+          <h3 data-ar="التنفيذ" data-en="Enforcement">التنفيذ</h3>
+          <p data-ar="تنفيذ الأحكام والسندات ومتابعة إجراءات الحجز." data-en="Enforcing judgments and instruments, and following attachment procedures.">تنفيذ الأحكام والسندات ومتابعة إجراءات الحجز.</p>
         </article>
         <article class="card">
-          <h3 data-ar="البحث القانوني" data-en="Legal research">البحث القانوني</h3>
-          <p data-ar="مذكرة بحث في نقطة محددة، كل رأي فيها جنبه النص أو الحكم اللي بيستند عليه." data-en="A research memo on one point, with the text or judgment behind every position cited next to it.">مذكرة بحث في نقطة محددة، كل رأي فيها جنبه النص أو الحكم اللي بيستند عليه.</p>
-          <p class="tags" data-ar="نصوص · أحكام · قائمة مصادر" data-en="Statutes · Judgments · Source list">نصوص · أحكام · قائمة مصادر</p>
+          <h3 data-ar="صياغة ومراجعة" data-en="Drafting and review">صياغة ومراجعة</h3>
+          <p data-ar="عقود، إنذارات رسمية، ومذكرات." data-en="Contracts, formal notices and memoranda.">عقود، إنذارات رسمية، ومذكرات.</p>
         </article>
         <article class="card">
-          <h3 data-ar="تنظيم ملف القضية" data-en="Organising a case file">تنظيم ملف القضية</h3>
-          <p data-ar="ملف يترتب بحيث تلاقي أي مستند في ثانية، وتعرف المطلوب في الجلسة الجاية." data-en="A file arranged so any document is found in seconds and you know what the next hearing needs.">ملف يترتب بحيث تلاقي أي مستند في ثانية، وتعرف المطلوب في الجلسة الجاية.</p>
-          <p class="tags" data-ar="فهرس مستندات · حافظة جلسة · نسخة رقمية" data-en="Document index · Hearing folder · Digital copy">فهرس مستندات · حافظة جلسة · نسخة رقمية</p>
+          <h3 data-ar="توعية قانونية" data-en="Legal awareness">توعية قانونية</h3>
+          <p data-ar="شرح مبسط لحقوقك قبل ما تمضي أو تتصرف." data-en="Your rights explained plainly before you sign or act.">شرح مبسط لحقوقك قبل ما تمضي أو تتصرف.</p>
         </article>
       </div>
     </div>
@@ -323,20 +345,20 @@
       <ol class="steps">
         <li>
           <div>
-            <h3 data-ar="ابعت الطلب" data-en="Send the request">ابعت الطلب</h3>
-            <p data-ar="تكتب اسمك ورقمك ونوع الموضوع والوقت اللي يناسبك في الفورم تحت." data-en="Your name, number, the type of matter and a time that suits you, in the form below.">تكتب اسمك ورقمك ونوع الموضوع والوقت اللي يناسبك في الفورم تحت.</p>
+            <h3 data-ar="املأ نموذج الحجز" data-en="Fill in the booking form">املأ نموذج الحجز</h3>
+            <p data-ar="الاسم، رقم التواصل، نوع القضية، ملخص الموضوع، والموعد المفضل — في الفورم تحت." data-en="Name, contact number, type of case, a summary and your preferred time — in the form below.">الاسم، رقم التواصل، نوع القضية، ملخص الموضوع، والموعد المفضل — في الفورم تحت.</p>
           </div>
         </li>
         <li>
           <div>
-            <h3 data-ar="أراجعه وأتواصل" data-en="I review and reply">أراجعه وأتواصل</h3>
-            <p data-ar="أقرأ الطلب وأتواصل معاك لتأكيد الميعاد، وأقولك الأجر قبل الموعد." data-en="I read the request, contact you to confirm the appointment, and tell you the fee before it.">أقرأ الطلب وأتواصل معاك لتأكيد الميعاد، وأقولك الأجر قبل الموعد.</p>
+            <h3 data-ar="نراجع الطلب ونرد عليك" data-en="We review and reply">نراجع الطلب ونرد عليك</h3>
+            <p data-ar="نراجع طلبك ونرد عليك لتأكيد الموعد والمستندات المطلوبة." data-en="We review your request and reply to confirm the time and the documents needed.">نراجع طلبك ونرد عليك لتأكيد الموعد والمستندات المطلوبة.</p>
           </div>
         </li>
         <li>
           <div>
             <h3 data-ar="الاستشارة" data-en="The consultation">الاستشارة</h3>
-            <p data-ar="أونلاين أو بموعد في الإسكندرية، وحضر معاك أي مستندات عندك." data-en="Online, or in person in Alexandria — bring whatever documents you have.">أونلاين أو بموعد في الإسكندرية، وحضر معاك أي مستندات عندك.</p>
+            <p data-ar="فهم الموقف، والخيارات المتاحة، والخطوة التالية بوضوح — أونلاين أو بموعد في الإسكندرية." data-en="Your position, the options open to you and the clear next step — online or in person in Alexandria.">فهم الموقف، والخيارات المتاحة، والخطوة التالية بوضوح — أونلاين أو بموعد في الإسكندرية.</p>
           </div>
         </li>
       </ol>
@@ -387,7 +409,8 @@
                 <option value="جنائي" data-ar="جنائي" data-en="Criminal">جنائي</option>
                 <option value="أحوال شخصية" data-ar="أحوال شخصية" data-en="Personal status">أحوال شخصية</option>
                 <option value="تنفيذ" data-ar="تنفيذ" data-en="Enforcement">تنفيذ</option>
-                <option value="عقود ومراجعة" data-ar="عقود ومراجعة" data-en="Contracts &amp; review">عقود ومراجعة</option>
+                <option value="صياغة ومراجعة" data-ar="صياغة ومراجعة" data-en="Drafting &amp; review">صياغة ومراجعة</option>
+                <option value="توعية قانونية" data-ar="توعية قانونية" data-en="Legal awareness">توعية قانونية</option>
                 <option value="أخرى" data-ar="أخرى" data-en="Other">أخرى</option>
               </select>
             </div>
@@ -414,13 +437,53 @@
       </div>
     </div>
   </section>
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-ar="أسئلة شائعة" data-en="Questions">أسئلة شائعة</p>
+        <h2 data-ar="قبل ما تحجز" data-en="Before you book">قبل ما تحجز</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary data-ar="هل الحجز ملزم؟" data-en="Is booking binding?">هل الحجز ملزم؟</summary>
+          <p data-ar="لا، الحجز مبدئي ويتأكد بالرد عليك." data-en="No. It is preliminary and is confirmed once we reply to you.">لا، الحجز مبدئي ويتأكد بالرد عليك.</p>
+        </details>
+        <details>
+          <summary data-ar="إيه المستندات المطلوبة؟" data-en="Which documents are needed?">إيه المستندات المطلوبة؟</summary>
+          <p data-ar="تختلف حسب الموضوع، ونحددها لك في رد التأكيد." data-en="They vary by matter; we list them for you in the confirmation reply.">تختلف حسب الموضوع، ونحددها لك في رد التأكيد.</p>
+        </details>
+        <details>
+          <summary data-ar="هل المعلومات سرية؟" data-en="Is my information confidential?">هل المعلومات سرية؟</summary>
+          <p data-ar="نعم، ما ترسله يُستخدم فقط للرد على طلبك." data-en="Yes. What you send is used only to answer your request.">نعم، ما ترسله يُستخدم فقط للرد على طلبك.</p>
+        </details>
+        <details>
+          <summary data-ar="إزاي أتواصل؟" data-en="How do I get in touch?">إزاي أتواصل؟</summary>
+          <p data-ar="بالبريد فقط: <a href=&quot;mailto:aboamerahmed656@gmail.com&quot;>aboamerahmed656@gmail.com</a>." data-en="By email only: <a href=&quot;mailto:aboamerahmed656@gmail.com&quot;>aboamerahmed656@gmail.com</a>.">بالبريد فقط: <a href="mailto:aboamerahmed656@gmail.com">aboamerahmed656@gmail.com</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" style="background:#f2efe8;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-ar="توعية سريعة" data-en="Quick awareness">توعية سريعة</p>
+        <h2 data-ar="قبل ما تمضي أو تتصرف" data-en="Before you sign or act">قبل ما تمضي أو تتصرف</h2>
+      </div>
+      <ul class="tips">
+        <li data-ar="قبل ما تمضي عقد إيجار: راجع المدة، والأجرة وزيادتها، والتأمين، وشروط الإخلاء." data-en="Before signing a lease: check the term, the rent and any increase, the deposit, and the eviction terms.">قبل ما تمضي عقد إيجار: راجع المدة، والأجرة وزيادتها، والتأمين، وشروط الإخلاء.</li>
+        <li data-ar="صحة التوقيع لا تنقل الملكية؛ نقل ملكية العقار يكون بالتسجيل." data-en="A signature authentication does not transfer ownership; real-estate ownership transfers by registration.">صحة التوقيع لا تنقل الملكية؛ نقل ملكية العقار يكون بالتسجيل.</li>
+        <li data-ar="احتفظ دائمًا بنسخة من أي مستند تمضيه أو تستلمه." data-en="Always keep a copy of anything you sign or receive.">احتفظ دائمًا بنسخة من أي مستند تمضيه أو تستلمه.</li>
+      </ul>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="wrap foot-in">
     <div>
-      <div class="foot-brand"><span class="monogram" style="width:32px;height:32px;font-size:17px">أ</span> <span data-ar="أحمد أبو عامر — خدمات قانونية" data-en="Ahmed H. Abo Amer — legal services">أحمد أبو عامر — خدمات قانونية</span></div>
-      <p style="margin-top:8px" data-ar="مطوبس، كفر الشيخ · مواعيد في الإسكندرية · عن بُعد" data-en="Metoubas, Kafr El-Sheikh · appointments in Alexandria · remote">مطوبس، كفر الشيخ · مواعيد في الإسكندرية · عن بُعد</p>
+      <div class="foot-brand"><span class="monogram" style="width:32px;height:32px;font-size:17px">أ</span> <span data-ar="أحمد حمودة أبو عامر — مكتب محاماة قيد التأسيس" data-en="Ahmed Hamouda Abu Amer — law office under establishment">أحمد حمودة أبو عامر — مكتب محاماة قيد التأسيس</span></div>
+      <p style="margin-top:8px" data-ar="مطوبس، كفر الشيخ · مواعيد في الإسكندرية · عن بُعد · للتواصل: <a href=&quot;mailto:aboamerahmed656@gmail.com&quot;>aboamerahmed656@gmail.com</a>" data-en="Metoubas, Kafr El-Sheikh · appointments in Alexandria · remote · contact: <a href=&quot;mailto:aboamerahmed656@gmail.com&quot;>aboamerahmed656@gmail.com</a>">مطوبس، كفر الشيخ · مواعيد في الإسكندرية · عن بُعد · للتواصل: <a href="mailto:aboamerahmed656@gmail.com">aboamerahmed656@gmail.com</a></p>
     </div>
     <div class="foot-links">
       <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
@@ -429,7 +492,7 @@
     </div>
   </div>
   <div class="wrap" style="margin-top:22px;font-size:12.5px;color:var(--muted)">
-    <span data-ar="© ٢٠٢٦ أحمد أبو عامر. الموقع للتعريف بالخدمات وحجز المواعيد، ولا يُعد استشارة قانونية بذاته." data-en="© 2026 Ahmed H. Abo Amer. This site describes services and takes bookings; it is not itself legal advice.">© ٢٠٢٦ أحمد أبو عامر. الموقع للتعريف بالخدمات وحجز المواعيد، ولا يُعد استشارة قانونية بذاته.</span>
+    <span data-ar="© ٢٠٢٦ أحمد حمودة أبو عامر. المكتب قيد التأسيس، والمحتوى توعية قانونية عامة لا تُعد استشارة قانونية بذاتها." data-en="© 2026 Ahmed Hamouda Abu Amer. The office is under establishment; the content is general legal awareness and is not itself legal advice.">© ٢٠٢٦ أحمد حمودة أبو عامر. المكتب قيد التأسيس، والمحتوى توعية قانونية عامة لا تُعد استشارة قانونية بذاتها.</span>
   </div>
 </footer>
 
@@ -475,8 +538,8 @@
     langBtn.textContent = l === "ar" ? "English" : "العربية";
     submitBtn.textContent = submitBtn.getAttribute("data-" + l);
     document.title = l === "ar"
-      ? "أحمد أبو عامر — خدمات قانونية وحجز استشارة"
-      : "Ahmed H. Abo Amer — legal services & consultation booking";
+      ? "أحمد حمودة أبو عامر — مكتب محاماة قيد التأسيس"
+      : "Ahmed Hamouda Abu Amer — law office under establishment";
     try { history.replaceState(null, "", location.pathname + location.search + "#" + l); } catch (e) {}
   }
 
