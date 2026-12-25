@@ -49,7 +49,7 @@
     display:flex;align-items:center;gap:10px;margin-bottom:14px;
   }
   .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);display:block}
-  section{padding:56px 0}
+  section{padding:56px 0;scroll-margin-top:72px}
   .section-head{max-width:640px;margin-bottom:30px}
   .section-head h2{font-size:clamp(26px,5.4vw,36px);margin-bottom:12px}
   .section-head p{color:var(--ink-soft)}
@@ -185,7 +185,9 @@
   .mobile-cta{
     position:fixed;inset-inline:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
     background:rgba(248,246,241,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px);
+    transition:opacity .2s ease, transform .2s ease;
   }
+  .mobile-cta.is-hidden{opacity:0;transform:translateY(110%);pointer-events:none}
   .mobile-cta a{width:100%}
 
   /* rtl/ltr niceties */
@@ -540,6 +542,14 @@
   var initial = (location.hash || "").replace("#", "");
   var sentFlag = /[?&]sent=1/.test(location.search);
   applyLang(initial === "en" ? "en" : "ar");
+
+  var cta = document.querySelector(".mobile-cta");
+  var bookSection = document.getElementById("book");
+  if (cta && bookSection && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      cta.classList.toggle("is-hidden", entries[0].isIntersecting);
+    }, { threshold: 0.06 }).observe(bookSection);
+  }
 
   if (sentFlag) {
     setMsg("ok", T[lang].ok);
