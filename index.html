@@ -28,7 +28,9 @@
     --wrap:1080px;
   }
   *{box-sizing:border-box}
+  .hp{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
   html{scroll-behavior:smooth}
+  body{overflow-x:hidden}
   body{
     margin:0;
     background:var(--paper);
@@ -356,7 +358,7 @@
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="_next" value="https://aboamerahmed656-max.github.io/law-office/?sent=1#book">
-          <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0" aria-hidden="true">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
 
           <div class="field">
             <label for="f-name" data-ar="الاسم" data-en="Name">الاسم</label>
