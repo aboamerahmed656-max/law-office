@@ -210,6 +210,25 @@
   .mobile-cta.is-hidden{opacity:0;transform:translateY(110%);pointer-events:none}
   .mobile-cta a{width:100%}
 
+  /* about portrait */
+  .about-photo{
+    margin:0 0 22px;width:100%;max-width:360px;border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);box-shadow:var(--shadow);background:#fff;
+  }
+  .about-photo img{display:block;width:100%;height:auto}
+
+  /* contact block */
+  .contact-block{
+    margin-top:22px;padding-top:18px;border-top:1px solid var(--line);
+    display:grid;gap:12px;justify-items:start;
+  }
+  .contact-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-size:15.5px;color:var(--ink)}
+  .contact-row .k{color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.02em}
+  .contact-row a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold-soft);padding-bottom:1px}
+  .contact-row a:hover{color:var(--gold);border-bottom-color:var(--gold)}
+  .contact-block .btn{width:auto;padding:12px 22px;font-size:15px;margin-top:4px;background:var(--ink);border-color:var(--ink);color:#f6f3ec}
+  .contact-block .btn:hover{background:#0b1c2d;border-color:#0b1c2d;color:#fff}
+
   /* rtl/ltr niceties */
   html[dir="ltr"] .eyebrow::before{margin-inline-end:0}
   html[dir="ltr"] .status-card{border-inline-start:4px solid var(--gold)}
@@ -280,6 +299,9 @@
   <section id="about">
     <div class="wrap about-grid">
       <div class="about-copy">
+        <figure class="about-photo">
+          <img src="portrait.jpg" width="900" height="1200" alt="Ahmed Hamouda Abu Amer" loading="lazy" decoding="async">
+        </figure>
         <div class="section-head">
           <p class="eyebrow" data-ar="من أنا" data-en="About">من أنا</p>
           <h2 data-ar="اشتغلت على الورق اللي بيوقف قضية أو يخلّصها" data-en="I have worked on the paper that makes or breaks a case">اشتغلت على الورق اللي بيوقف قضية أو يخلّصها</h2>
@@ -374,6 +396,18 @@
         </div>
         <p data-ar="اكتب طلبك هنا، وأرد عليك لتأكيد الموعد. لا يُدفع أي مبلغ على الموقع، وأجر الشغل على المستند يُتفق عليه قبل البدء." data-en="Write your request here and I will come back to you to confirm the time. Nothing is paid on this site; the fee for the work on the document is agreed before we start.">اكتب طلبك هنا، وأرد عليك لتأكيد الموعد. لا يُدفع أي مبلغ على الموقع، وأجر الشغل على المستند يُتفق عليه قبل البدء.</p>
         <p class="book-note" data-ar="<strong>بياناتك تصلني مباشرة</strong>، ولا تُنشر على الموقع." data-en="<strong>Your details reach me directly</strong> and are never published on this site."><strong>بياناتك تصلني مباشرة</strong>، ولا تُنشر على الموقع.</p>
+
+        <div class="contact-block">
+          <p class="contact-row">
+            <span class="k" data-ar="الموبايل" data-en="Phone">الموبايل</span>
+            <a href="tel:+201068434405" dir="ltr">01068434405</a>
+          </p>
+          <p class="contact-row">
+            <span class="k" data-ar="ساعات العمل" data-en="Working hours">ساعات العمل</span>
+            <span data-ar="يوميًا من 10 صباحًا إلى 10 مساءً" data-en="Every day, 10am to 10pm">يوميًا من 10 صباحًا إلى 10 مساءً</span>
+          </p>
+          <a class="btn" href="https://wa.me/201068434405" target="_blank" rel="noopener" data-ar="كلمني على واتساب" data-en="Message me on WhatsApp">كلمني على واتساب</a>
+        </div>
       </div>
 
       <div>
@@ -488,6 +522,7 @@
     <div>
       <div class="foot-brand"><span class="monogram" style="width:32px;height:32px;font-size:17px">أ</span> <span data-ar="أحمد حمودة أبو عامر — خدمات قانونية" data-en="Ahmed Hamouda Abu Amer — legal services">أحمد حمودة أبو عامر — خدمات قانونية</span></div>
       <p style="margin-top:8px" data-ar="مطوبس، كفر الشيخ · مواعيد في الإسكندرية · عن بُعد · للتواصل: <a href=&quot;mailto:aboamerahmed656@gmail.com&quot;>aboamerahmed656@gmail.com</a>" data-en="Metoubas, Kafr El-Sheikh · appointments in Alexandria · remote · contact: <a href=&quot;mailto:aboamerahmed656@gmail.com&quot;>aboamerahmed656@gmail.com</a>">مطوبس، كفر الشيخ · مواعيد في الإسكندرية · عن بُعد · للتواصل: <a href="mailto:aboamerahmed656@gmail.com">aboamerahmed656@gmail.com</a></p>
+      <p style="margin-top:6px" data-ar="موبايل وواتساب: <a href=&quot;tel:+201068434405&quot; dir=&quot;ltr&quot;>01068434405</a> · يوميًا من 10 صباحًا إلى 10 مساءً" data-en="Phone and WhatsApp: <a href=&quot;tel:+201068434405&quot; dir=&quot;ltr&quot;>01068434405</a> · every day, 10am to 10pm">موبايل وواتساب: <a href="tel:+201068434405" dir="ltr">01068434405</a> · يوميًا من 10 صباحًا إلى 10 مساءً</p>
     </div>
     <div class="foot-links">
       <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
