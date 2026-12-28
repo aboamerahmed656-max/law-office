@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /law-office/
+Sitemap: https://aboamerahmed656-max.github.io/law-office/sitemap.xml
