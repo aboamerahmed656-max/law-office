@@ -1,0 +1,19 @@
+{
+  "name": "أحمد حمودة أبو عامر — خدمات قانونية",
+  "short_name": "أبو عامر",
+  "start_url": "/law-office/",
+  "scope": "/law-office/",
+  "display": "standalone",
+  "background_color": "#10263c",
+  "theme_color": "#10263c",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
