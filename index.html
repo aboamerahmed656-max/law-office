@@ -222,10 +222,13 @@
 
   /* about portrait */
   .about-photo{
-    margin:0 0 22px;width:100%;max-width:360px;border-radius:var(--radius);overflow:hidden;
-    border:1px solid var(--line);box-shadow:var(--shadow);background:#fff;
+    margin:0 auto 26px;width:100%;max-width:300px;border-radius:var(--radius);overflow:hidden;
+    border:2px solid var(--gold-soft);box-shadow:var(--shadow);background:var(--paper);
+    text-align:center;
   }
-  .about-photo img{display:block;width:100%;height:auto}
+  .about-photo img{display:block;width:100%;height:auto;max-height:380px;object-fit:contain;object-position:center;background:var(--paper)}
+  .about-photo figcaption{padding:10px 12px;font-size:14px;font-weight:600;color:var(--ink-soft);background:#fff}
+  @media (min-width:900px){.about-photo{margin-inline:0}}
 
   /* contact block */
   .contact-block{
@@ -310,7 +313,8 @@
     <div class="wrap about-grid">
       <div class="about-copy">
         <figure class="about-photo">
-          <img src="portrait.jpg" width="900" height="1200" alt="Ahmed Hamouda Abu Amer" loading="lazy" decoding="async">
+          <img src="portrait.jpg" alt="Ahmed Hamouda Abu Amer" loading="lazy" decoding="async">
+          <figcaption data-ar="أحمد حمودة أبو عامر — مساعد قانوني" data-en="Ahmed Hamouda Abu Amer — Legal Assistant">أحمد حمودة أبو عامر — مساعد قانوني</figcaption>
         </figure>
         <div class="section-head">
           <p class="eyebrow" data-ar="من أنا" data-en="About">من أنا</p>
