@@ -747,5 +747,28 @@
   }
 })();
 </script>
+
+<div id="dhikr-toast" role="status" style="position:fixed;inset-inline:16px;bottom:16px;z-index:999;max-width:520px;margin:auto;background:#10263c;color:#f4f1ea;border:1px solid #c8a35a;border-radius:16px;padding:14px 44px 14px 18px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55);font-weight:700;text-align:center;display:none">
+  <span id="dhikr-text"></span>
+  <button type="button" aria-label="إغلاق" onclick="document.getElementById('dhikr-toast').style.display='none'" style="position:absolute;inset-inline-end:10px;top:8px;background:none;border:0;color:#e7d9bd;font-size:20px;cursor:pointer">×</button>
+</div>
+<script>
+(function(){
+  var adhkar=['صلِّ على النبي محمد ﷺ','سبحان الله وبحمده، سبحان الله العظيم','الحمد لله','الله أكبر','لا إله إلا الله','أستغفر الله العظيم وأتوب إليه','لا حول ولا قوة إلا بالله','اللهم صلِّ وسلم وبارك على نبينا محمد'];
+  var i=Math.floor(Math.random()*adhkar.length);
+  var box=document.getElementById('dhikr-toast');
+  document.getElementById('dhikr-text').textContent=adhkar[i];
+  setTimeout(function(){box.style.display='block';},600);
+  setTimeout(function(){box.style.display='none';},9000);
+  document.addEventListener('visibilitychange',function(){
+    if(document.visibilityState==='visible'){
+      i=(i+1)%adhkar.length;
+      document.getElementById('dhikr-text').textContent=adhkar[i];
+      box.style.display='block';
+      setTimeout(function(){box.style.display='none';},7000);
+    }
+  });
+})();
+</script>
 </body>
 </html>
