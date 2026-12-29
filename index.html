@@ -330,6 +330,13 @@ section,.card,.service{transition:transform .6s var(--ease),box-shadow .6s var(-
 a,button{transition:transform .35s var(--ease),background .35s,box-shadow .35s}
 button:active,a:active{transform:scale(.97)}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* Animation v2 */
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes shine{0%{background-position:200% center}100%{background-position:-200% center}}
+h1{background:linear-gradient(90deg,currentColor,#c9a24b,currentColor);background-size:200% auto;-webkit-background-clip:text;background-clip:text;animation:shine 6s linear infinite}
+.hero img,.portrait{animation:floaty 6s ease-in-out infinite}
+.reveal{transition-delay:calc(var(--i,0)*70ms)}
 </style>
 </head>
 <body>
